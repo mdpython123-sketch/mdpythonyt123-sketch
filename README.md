@@ -14,5 +14,37 @@
 - TikTok: @mdrokivai99999
 - Website: Coming Soon
 
----
-> ⚡ Z X 4 VIP - LEVEL UP
+---ZX4 VIP - LEVEL UP
+
+""""""❞"""""❝""""""|||||||||||||
+UP# 🔥 TERMUX SETUP COMMAND
+
+```bash
+pkg update && pkg upgrade -y
+termux-setup-storage
+termux-change-repo
+pkg install git -y
+pkg install python -y
+pkg install python-pip -y
+pkg install php -y
+pkg install nano -y
+pkg install vim -y
+pkg install curl -y
+pkg install wget -y
+pkg install openssh -y
+pkg install zip unzip -y
+pkg install tar -y
+pkg install nodejs -y
+pkg install jq tree -y
+pkg install clang make cmake -y
+python -m pip install --upgrade pip setuptools wheel
+
+git config --global init.defaultBranch main
+git config --global core.editor nano
+
+mkdir ~/Tools
+mkdir ~/Scripts
+
+clear
+exic
+
